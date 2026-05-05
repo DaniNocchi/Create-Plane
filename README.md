@@ -3,8 +3,8 @@ I made a plane in Create Aeronautics and I decided to document some important st
 This ended up becoming a bigger document than I've expected.
 
 #### Downloads
-Plane  
-Modpack Used
+[Plane](https://downgit.github.io/#/home?url=https://github.com/DaniNocchi/Create-Plane/blob/main/plane.nbt)  
+[Modpack Used](https://downgit.github.io/#/home?url=https://github.com/DaniNocchi/Create-Plane/blob/main/Create%20Plane%201.0.0.mrpack)
 
 ## Keybinds and Frequencies
 |Action|Keybind|First Frequency|Second Frequency| 
